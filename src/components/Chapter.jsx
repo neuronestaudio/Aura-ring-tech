@@ -47,7 +47,7 @@ export default function Chapter({ chapter, progressRef }) {
           <span className="h-px w-8 bg-[#ff8a6b]/55" />
         )}
       </div>
-      <h2 className="font-[Space_Grotesk] text-3xl md:text-5xl font-light text-balance leading-[1.1]">
+      <h2 className="font-[Space_Grotesk] text-3xl md:text-5xl font-light tracking-[-0.015em] text-balance leading-[1.1]">
         {chapter.title}
       </h2>
       <p className="text-neutral-200/90 text-sm md:text-base leading-relaxed max-w-sm">

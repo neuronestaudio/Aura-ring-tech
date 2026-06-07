@@ -109,7 +109,7 @@ export default function CinematicLanding() {
   return (
     <div ref={rootRef}>
       {/* Intro */}
-      <section className="relative h-screen flex flex-col items-center justify-center overflow-hidden">
+      <section className="relative min-h-[100dvh] flex flex-col items-center justify-center overflow-hidden">
         {/* faint poster of the ring hero */}
         <div
           className="absolute inset-0 bg-cover bg-center opacity-40"
@@ -120,7 +120,7 @@ export default function CinematicLanding() {
           <p className="text-[11px] tracking-[0.55em] uppercase text-[#ff9d82]/70 mb-7">
             Aura Ring
           </p>
-          <h1 className="font-[Space_Grotesk] text-5xl md:text-8xl font-light text-center text-balance max-w-4xl px-6 leading-[1.04]">
+          <h1 className="font-[Space_Grotesk] text-5xl md:text-8xl font-light tracking-[-0.02em] text-center text-balance max-w-4xl px-6 leading-[1.04]">
             The whole of you, on one finger
           </h1>
           <p className="mt-8 max-w-md text-center text-neutral-300/80 text-sm md:text-base leading-relaxed px-6">
@@ -162,11 +162,11 @@ export default function CinematicLanding() {
       </section>
 
       {/* Outro */}
-      <section className="relative min-h-screen flex flex-col items-center justify-center gap-8 py-32 overflow-hidden">
+      <section className="relative min-h-[100dvh] flex flex-col items-center justify-center gap-8 py-32 overflow-hidden">
         <p className="text-[11px] tracking-[0.55em] uppercase text-[#ff9d82]/60">
           Aura Ring
         </p>
-        <h2 className="font-[Space_Grotesk] text-4xl md:text-7xl font-light text-center text-balance max-w-3xl px-6 leading-[1.08]">
+        <h2 className="font-[Space_Grotesk] text-4xl md:text-7xl font-light tracking-[-0.02em] text-center text-balance max-w-3xl px-6 leading-[1.08]">
           Wellness you wear, not one you chase
         </h2>
         <p className="text-neutral-300/80 max-w-xl text-center px-6 leading-relaxed">
@@ -179,7 +179,7 @@ export default function CinematicLanding() {
             e.preventDefault()
             window.scrollTo({ top: 0, behavior: 'smooth' })
           }}
-          className="mt-6 inline-flex items-center gap-3 text-[11px] tracking-[0.35em] uppercase text-[#ffb6a1]/90 border border-[#ff6a45]/25 rounded-full px-7 py-3 hover:border-[#ff6a45]/60 hover:text-[#ffd9c9] transition-colors"
+          className="mt-6 inline-flex items-center gap-3 text-[11px] tracking-[0.35em] uppercase text-[#ffb6a1]/90 border border-[#ff6a45]/25 rounded-full px-7 py-3 transition-all duration-300 hover:border-[#ff6a45]/60 hover:text-[#ffd9c9] active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff6a45]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#08090d]"
         >
           Watch it again
         </a>
